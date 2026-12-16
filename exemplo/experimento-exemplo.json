@@ -1,0 +1,38 @@
+{
+  "titulo": "Pêndulo de 40 cm",
+  "pergunta": "O comprimento do fio muda o ritmo de balanço de um pêndulo?",
+  "hipotese": "Se o fio for mais longo, então o pêndulo balançará mais devagar.",
+  "variavel_independente": "comprimento do fio em cm",
+  "variavel_dependente": "tempo de 10 balanços em segundos",
+  "controles": [
+    "mesma porca como peso",
+    "mesmo ângulo de partida"
+  ],
+  "esperado_sobe": true,
+  "observacoes": [
+    {
+      "dia": 1,
+      "valor": 12.6,
+      "nota": "fio de 40 cm, 1ª medição"
+    },
+    {
+      "dia": 2,
+      "valor": 12.8,
+      "nota": "repetição"
+    },
+    {
+      "dia": 3,
+      "valor": 12.5
+    },
+    {
+      "dia": 4,
+      "valor": 17.9,
+      "nota": "fio de 80 cm"
+    },
+    {
+      "dia": 5,
+      "valor": 18.1,
+      "nota": "fio de 80 cm, repetição"
+    }
+  ]
+}
