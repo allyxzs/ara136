@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 136 Ciência para Curiosos">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a3e635"/><stop offset="1" stop-color="#16a34a"/></linearGradient></defs>
+<rect width="256" height="256" rx="56" fill="#081c1a"/>
+<path d="M104 34h48v56l52 108a26 26 0 0 1-23 38H75a26 26 0 0 1-23-38l52-108z"
+fill="#ffffff10" stroke="#9fc6ba" stroke-width="5"/>
+<path d="M76 168l28-40h48l28 40a20 20 0 0 1-18 30H94a20 20 0 0 1-18-30z" fill="url(#g)"/>
+<circle cx="112" cy="182" r="9" fill="#ecfccb"/><circle cx="142" cy="172" r="6" fill="#ecfccb"/>
+<circle cx="128" cy="156" r="5" fill="#ecfccb"/>
+<rect x="94" y="24" width="68" height="18" rx="9" fill="#2f5d55"/>
+</svg>
